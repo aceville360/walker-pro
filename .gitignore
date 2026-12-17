@@ -1,0 +1,20 @@
+# Build output
+build/
+app/build/
+.gradle/
+.kotlin/
+local.properties
+*.iml
+.idea/
+.DS_Store
+
+# Runtime data / secrets
+server/walker.db
+server/walker.db-*
+server/tls/
+*.jks
+*.keystore
+keystore.pass
+*service-account*.json
+*play-integrity*.json
+.env

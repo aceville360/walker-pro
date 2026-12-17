@@ -1,0 +1,12 @@
+{
+  "name": "walker-pro-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Walker pro rewards backend: ledger, anti-cheat, groups, chat, redemption",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "WALKER_DEBUG=1 node index.js"
+  },
+  "engines": { "node": ">=22.5" }
+}
